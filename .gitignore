@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded files
+uploaded_sheets/*
+!uploaded_sheets/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log

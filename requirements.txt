@@ -1,0 +1,17 @@
+fastapi>=0.111.0
+uvicorn>=0.30.0
+python-multipart>=0.0.9
+streamlit>=1.38.0
+sqlalchemy>=2.0.30
+pydantic>=2.7.0
+pydantic-settings>=2.3.0
+opencv-python-headless>=4.10.0
+numpy>=1.26.4
+Pillow>=10.3.0
+easyocr>=1.7.1
+transformers>=4.42.0
+torch>=2.3.0
+FlagEmbedding>=1.2.10
+requests>=2.32.3
+pandas>=2.2.2
+plotly>=5.22.0
