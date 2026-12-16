@@ -1,8 +1,14 @@
 import os
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
 import requests
 import streamlit as st
 import pandas as pd
 import plotly.express as px
+
 from backend.config import settings
 
 API_URL = settings.API_BASE_URL
